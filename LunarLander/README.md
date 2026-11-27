@@ -1,0 +1,5 @@
+The Lunar Lander project is a digital implementation of a lunar landing simulation using SystemVerilog. The objective of the game is to safely land a spacecraft by adjusting its thrust while accounting for gravity, velocity, altitude, and limited fuel. The player controls the thrust using push-button inputs and monitors the spacecraft's current conditions through seven-segment displays.
+
+The design consists of four main functional modules: an arithmetic logic unit (ALU), memory, control logic, and display logic. The ALU uses binary-coded decimal (BCD) arithmetic to calculate the next altitude, velocity, and fuel values. The memory module stores these values, while the control module determines whether the spacecraft has successfully landed or crashed based on its altitude and velocity. The display module allows the player to switch between the four spacecraft parameters and indicates the landing outcome using red and green LEDs.
+
+This project demonstrates modular RTL design, combinational and sequential logic, BCD arithmetic, clock prescaling, input synchronization, and seven-segment display interfacing.
